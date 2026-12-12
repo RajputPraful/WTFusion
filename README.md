@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WTFusion website
 
 Next.js (App Router), React, TypeScript, Tailwind CSS, Framer Motion, GSAP, Lucide.
@@ -46,3 +47,6 @@ Pages, filters and the sitemap pick them up on the next build or deploy. No page
 - [ ] Set NEXT_PUBLIC_SITE_URL to your domain.
 
 `scripts/` holds the Python that drew the placeholders; the website does not need it.
+=======
+# WTFusion
+>>>>>>> bf51b3915f83e95479524b5e96cc0a67d7ee391c
